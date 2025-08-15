@@ -1,0 +1,22 @@
+.bg-navbar {
+  background-color: #423e37;
+}
+.header {
+  background-color: #423e37;
+}
+.navbar a {
+  color: #fff;
+}
+.active {
+  color: white;
+  font-weight: bold;
+  border-bottom: 2px solid #fff;
+}
+.nav-item a:hover {
+  color: #fff;
+  border-bottom: 2px solid #fff;
+}
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.4);
+  /* opacity: 0.4;*/
+}
